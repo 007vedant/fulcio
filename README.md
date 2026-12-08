@@ -155,7 +155,7 @@ To get more information about Slack and other communication channels please view
 
 In addition to this README file, the docs folder contains additional helper documentation:
 
-- **certificate-specification.md**. This file includes the requirements for root, intermediate, and issued certificates.   The document applies to all instances of Fulcio, including the production instance and all private instances.
+- **certificate-specification.md**. This file includes the requirements for root, intermediate, and issued certificates. The document applies to all instances of Fulcio, including the production instance and all private instances.
 - **ctlog.md**. Certificate transparency log information, including information on signed certificate timestamps and a sharding strategy for the  CT log.
 - **how-certifcate-issuing-works.md**. This document walks through the process of issuing a code signing certificate.  
 - **hsm-support.md**. Using Fulcio with a pkcs11 capable device such as SoftHSM.
